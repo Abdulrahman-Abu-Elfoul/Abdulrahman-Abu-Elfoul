@@ -84,3 +84,12 @@ Gradient Boosting and XGBoost tied on this split. A chronological holdout would 
 
 </details>
 
+## Technical Skills
+
+| Area | Tools and methods |
+| --- | --- |
+| **Programming & data analysis** | Python, SQL, pandas, NumPy, PySpark, Matplotlib, Seaborn, Power BI |
+| **Machine learning & anomaly detection** | scikit-learn, XGBoost, PyTorch, TensorFlow, classification, Isolation Forest, tabular foundation models (TabICL, TabPFN) |
+| **Model evaluation & explainability** | Chronological splitting, IID and OOD evaluation, average precision, ROC-AUC, macro F₁, SHAP |
+| **Computer vision** | Ultralytics YOLOv8, OpenCV, object detection, bounding-box annotation, video inference |
+| **Applied AI & development** | LLMs, RAG, LangChain, Hugging Face, Streamlit, FastAPI, Docker, Git/GitHub, Linux |
